@@ -1,0 +1,6 @@
+{
+  "name": "Poster Archive",
+  "description": "An exquisite digital archive and exhibition browser for 10 curated posters. Featuring smooth layout transitions, detailed metadata exploration, search, tag filtering, color theme mapping, and high-fidelity fullscreen views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
